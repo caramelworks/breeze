@@ -1,0 +1,9 @@
+{
+  "name": "caramel/breeze",
+  "version": "0.1.0",
+  "description": "Minimal auth scaffolding for Caramel — port of Laravel Breeze",
+  "require": {},
+  "providers": ["caramel::breeze::BreezeServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
