@@ -19,8 +19,8 @@ This scaffolds:
 - `routes/auth.cpp` — login, register, logout, password reset routes
 - `app/Http/Controllers/Auth/LoginController.hpp`
 - `app/Http/Controllers/Auth/RegisterController.hpp`
-- `resources/views/auth/login.blade.cpp`
-- `resources/views/auth/register.blade.cpp`
+- `resources/views/auth/login.blade.html`
+- `resources/views/auth/register.blade.html`
 
 ## Programmatic Use
 

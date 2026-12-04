@@ -71,12 +71,12 @@ public:
         if (config_.stack == "blade") {
             if (config_.with_login) {
                 write_file(result,
-                           root / config_.views_dir / "login.blade.cpp",
+                           root / config_.views_dir / "login.blade.html",
                            std::string(stubs::login_view));
             }
             if (config_.with_register) {
                 write_file(result,
-                           root / config_.views_dir / "register.blade.cpp",
+                           root / config_.views_dir / "register.blade.html",
                            std::string(stubs::register_view));
             }
         }
@@ -103,9 +103,9 @@ public:
             check(root / config_.controllers_dir / "RegisterController.hpp");
         if (config_.stack == "blade") {
             if (config_.with_login)
-                check(root / config_.views_dir / "login.blade.cpp");
+                check(root / config_.views_dir / "login.blade.html");
             if (config_.with_register)
-                check(root / config_.views_dir / "register.blade.cpp");
+                check(root / config_.views_dir / "register.blade.html");
         }
 
         return result;
